@@ -1,0 +1,62 @@
+# Travel Agent with LangGraph & MCP Weather Integration
+# Requirements File
+#
+# This file lists the Python packages required for the project.
+# We use latest stable versions to ensure you get recent bug fixes
+# and security patches while maintaining compatibility.
+#
+# Installation:
+#   pip install -r requirements.txt
+#
+# Or install individually:
+#   pip install requests jupyter notebook langgraph langchain-core
+
+# Core dependencies (REQUIRED)
+# ============================================================
+
+# HTTP library for API calls (weather API, SAP Hyperspace)
+requests>=2.31.0
+
+# Agent framework for building LLM agents
+langgraph>=1.0.0
+
+# LangChain core components for LLM integration
+langchain-core>=1.0.0
+
+# Jupyter notebook environment (OPTIONAL but recommended)
+# ============================================================
+# These are needed to run the interactive notebooks.
+# If you only want to run Python scripts, these are optional.
+
+# Jupyter meta-package
+jupyter>=1.0.0
+
+# Jupyter notebook server
+notebook>=7.0.0
+
+# Additional utilities (OPTIONAL)
+# ============================================================
+
+# For loading environment variables from .env files
+# python-dotenv>=1.0.0
+
+# For better JSON handling (already included with Python)
+# No additional packages needed
+
+# Notes:
+# ============================================================
+# - Using >= (greater than or equal) allows pip to install
+#   the latest compatible version
+# - All version numbers are minimum versions that are known to work
+# - The code is designed to work with latest stable releases
+# - If you encounter issues, you can pin to specific versions
+#   by replacing >= with ==
+#
+# Example for pinning specific version:
+#   requests==2.33.1
+#
+# To see installed versions:
+#   pip list | grep -E "(requests|jupyter|langgraph|langchain)"
+#
+# To upgrade all packages:
+#   pip install --upgrade -r requirements.txt

@@ -1,0 +1,304 @@
+/* Portfolio Designer Styles */
+
+/* Page Background */
+.sapMPage {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%) !important;
+    min-height: 100vh;
+}
+
+/* Hero Header Section */
+.heroHeader {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.95) 0%, rgba(118, 75, 162, 0.95) 100%);
+    padding: 60px 20px;
+    border-radius: 0 0 50px 50px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    margin-bottom: 40px;
+}
+
+.heroContent {
+    max-width: 800px;
+}
+
+/* Profile Icon */
+.profileIcon {
+    background: linear-gradient(135deg, #fff 0%, #f0f0f0 100%);
+    border-radius: 50%;
+    padding: 25px !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    color: #667eea !important;
+}
+
+/* Hero Name */
+.heroName {
+    color: #ffffff !important;
+    font-size: 3rem !important;
+    font-weight: 800 !important;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    margin-top: 20px !important;
+    letter-spacing: 2px;
+}
+
+/* Hero Subtitle */
+.heroSubtitle {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-size: 1.3rem !important;
+    font-weight: 400;
+    margin-top: 8px;
+}
+
+/* Contact Bar */
+.contactBar {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 50px;
+    padding: 15px 30px;
+    margin-top: 30px !important;
+}
+
+.contactItem {
+    padding: 8px 20px;
+    margin: 5px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.contactItem:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: translateY(-2px);
+}
+
+.contactIcon {
+    color: #ffffff !important;
+    margin-right: 8px;
+    font-size: 1.2rem !important;
+}
+
+.contactItem .sapMText {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+.contactLink {
+    color: #ffffff !important;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.contactLink:hover {
+    text-decoration: underline;
+}
+
+/* Section Title */
+.sectionTitle {
+    color: #ffffff !important;
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.sectionSubtitle {
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-size: 1.1rem !important;
+    margin-top: 5px;
+}
+
+/* Folder Container */
+.folderContainer {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Folder Items */
+.folderItem {
+    margin: 20px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.folderItem:hover {
+    transform: translateY(-15px) scale(1.05);
+}
+
+/* Folder Buttons - Base Style */
+.folderButton {
+    width: 140px !important;
+    height: 140px !important;
+    border-radius: 25px !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease !important;
+    border: none !important;
+}
+
+.folderButton .sapUiIcon {
+    font-size: 3.5rem !important;
+    color: #ffffff !important;
+}
+
+.folderButton:hover {
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* Individual Folder Colors */
+.educationFolder {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%) !important;
+}
+
+.experienceFolder {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%) !important;
+}
+
+.skillsFolder {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%) !important;
+}
+
+.achievementsFolder {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%) !important;
+}
+
+.responsibilityFolder {
+    background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%) !important;
+}
+
+/* Folder Labels */
+.folderLabel {
+    color: #ffffff !important;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    margin-top: 15px !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Dialog Styling */
+.sapMDialog {
+    border-radius: 20px !important;
+    overflow: hidden;
+}
+
+.sapMDialogTitle {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff !important;
+}
+
+.sapMDialogSection {
+    padding: 20px;
+}
+
+/* List Items in Dialog */
+.sapMSLI {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+    padding: 12px 0 !important;
+}
+
+.sapMSLI:hover {
+    background: rgba(102, 126, 234, 0.05) !important;
+}
+
+/* Skills Badges */
+.sapMObjStatus.sapMObjStatusInverted {
+    border-radius: 20px;
+    padding: 6px 14px;
+    margin: 4px;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .heroName {
+        font-size: 2rem !important;
+    }
+    
+    .heroSubtitle {
+        font-size: 1rem !important;
+    }
+    
+    .contactBar {
+        padding: 10px 15px;
+    }
+    
+    .contactItem {
+        padding: 6px 12px;
+    }
+    
+    .folderButton {
+        width: 110px !important;
+        height: 110px !important;
+    }
+    
+    .folderButton .sapUiIcon {
+        font-size: 2.5rem !important;
+    }
+    
+    .folderItem {
+        margin: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .heroHeader {
+        padding: 40px 15px;
+        border-radius: 0 0 30px 30px;
+    }
+    
+    .heroName {
+        font-size: 1.8rem !important;
+    }
+    
+    .sectionTitle {
+        font-size: 1.5rem !important;
+    }
+    
+    .folderButton {
+        width: 90px !important;
+        height: 90px !important;
+    }
+    
+    .folderButton .sapUiIcon {
+        font-size: 2rem !important;
+    }
+    
+    .folderLabel {
+        font-size: 0.9rem !important;
+    }
+}
+
+/* Animation for page load */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.folderItem {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.folderItem:nth-child(1) { animation-delay: 0.1s; }
+.folderItem:nth-child(2) { animation-delay: 0.2s; }
+.folderItem:nth-child(3) { animation-delay: 0.3s; }
+.folderItem:nth-child(4) { animation-delay: 0.4s; }
+.folderItem:nth-child(5) { animation-delay: 0.5s; }
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}

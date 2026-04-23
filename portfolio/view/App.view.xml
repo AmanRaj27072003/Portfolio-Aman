@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    controllerName="portfolio.controller.App">
+    
+    <App id="app">
+        <pages>
+            <Page backgroundDesign="Transparent" enableScrolling="true" showHeader="false">
+                <content>
+                    <!-- Hero Header Section -->
+                    <VBox class="heroHeader" alignItems="Center">
+                        <VBox alignItems="Center" class="heroContent">
+                            <core:Icon src="sap-icon://customer" size="6rem" class="profileIcon"/>
+                            <Title text="AMAN RAJ" level="H1" class="heroName"/>
+                            <Text text="Software Developer | SAP Scholar" class="heroSubtitle"/>
+                            
+                            <!-- Contact Info Bar -->
+                            <HBox class="contactBar sapUiMediumMarginTop" wrap="Wrap" justifyContent="Center">
+                                <HBox alignItems="Center" class="contactItem">
+                                    <core:Icon src="sap-icon://iphone" class="contactIcon"/>
+                                    <Text text="+91-7033500698"/>
+                                </HBox>
+                                <HBox alignItems="Center" class="contactItem">
+                                    <core:Icon src="sap-icon://email" class="contactIcon"/>
+                                    <Link text="amanrajdmk1@gmail.com" href="mailto:amanrajdmk1@gmail.com" class="contactLink"/>
+                                </HBox>
+                                <HBox alignItems="Center" class="contactItem">
+                                    <core:Icon src="sap-icon://collaborate" class="contactIcon"/>
+                                    <Link text="LinkedIn" href="https://www.linkedin.com/in/aman-raj" target="_blank" class="contactLink"/>
+                                </HBox>
+                                <HBox alignItems="Center" class="contactItem">
+                                    <core:Icon src="sap-icon://source-code" class="contactIcon"/>
+                                    <Link text="GitHub" href="https://github.com/AmanRaj27072003" target="_blank" class="contactLink"/>
+                                </HBox>
+                            </HBox>
+                        </VBox>
+                    </VBox>
+                    
+                    <!-- Folder Section Title -->
+                    <VBox alignItems="Center" class="sapUiLargeMarginTop">
+                        <Title text="My Portfolio" level="H2" class="sectionTitle"/>
+                        <Text text="Click on any folder to explore" class="sectionSubtitle"/>
+                    </VBox>
+                    
+                    <!-- Folder Grid -->
+                    <HBox justifyContent="Center" wrap="Wrap" class="folderContainer">
+                        <!-- Education Folder -->
+                        <VBox alignItems="Center" class="folderItem">
+                            <Button
+                                icon="sap-icon://education"
+                                type="Transparent"
+                                press="onEducationPress"
+                                class="folderButton educationFolder"/>
+                            <Text text="Education" class="folderLabel"/>
+                        </VBox>
+                        
+                        <!-- Experience Folder -->
+                        <VBox alignItems="Center" class="folderItem">
+                            <Button
+                                icon="sap-icon://business-card"
+                                type="Transparent"
+                                press="onExperiencePress"
+                                class="folderButton experienceFolder"/>
+                            <Text text="Experience" class="folderLabel"/>
+                        </VBox>
+                        
+                        <!-- Skills Folder -->
+                        <VBox alignItems="Center" class="folderItem">
+                            <Button
+                                icon="sap-icon://wrench"
+                                type="Transparent"
+                                press="onSkillsPress"
+                                class="folderButton skillsFolder"/>
+                            <Text text="Skills" class="folderLabel"/>
+                        </VBox>
+                        
+                        <!-- Achievements Folder -->
+                        <VBox alignItems="Center" class="folderItem">
+                            <Button
+                                icon="sap-icon://competitor"
+                                type="Transparent"
+                                press="onAchievementsPress"
+                                class="folderButton achievementsFolder"/>
+                            <Text text="Achievements" class="folderLabel"/>
+                        </VBox>
+                        
+                        <!-- Responsibility Folder -->
+                        <VBox alignItems="Center" class="folderItem">
+                            <Button
+                                icon="sap-icon://lead"
+                                type="Transparent"
+                                press="onResponsibilityPress"
+                                class="folderButton responsibilityFolder"/>
+                            <Text text="Leadership" class="folderLabel"/>
+                        </VBox>
+                    </HBox>
+                </content>
+            </Page>
+        </pages>
+    </App>
+</mvc:View>
